@@ -15,6 +15,8 @@ archived_at: null
 **AI Systems Engineer**  
 *Creator of [REI.ai](https://github.com/aaronmarchant96-max/rei-ai) — The OpenAI-Compatible FinOps Proxy & Pre-Spend LLM Router.*
 
+> *"Rather than spending my life chasing success down a single path, I want to become increasingly capable across many paths. Every experience should strengthen my ability to navigate the next, and every skill should create opportunities that previously didn't exist. My goal is to position myself where success has more opportunities to find me."*
+
 > **"REI does not begin by asking for control of your AI traffic. It begins by earning the right to recommend a change."**
 
 ---
